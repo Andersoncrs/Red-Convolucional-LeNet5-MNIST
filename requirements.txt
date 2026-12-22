@@ -1,0 +1,13 @@
+# Dependencias del proyecto Red Convolucional LeNet-5 (MNIST)
+# Entorno recomendado: Python 3.12 (micromamba / conda)
+# Nota: Keras 3 requiere un backend instalado (TensorFlow, JAX o PyTorch).
+# Este proyecto se ejecutó y verificó con Python 3.12.16, TensorFlow 2.22.0 y Keras 3.15.1.
+
+keras>=3.10.0
+tensorflow>=2.19.0
+numpy>=2.0.0
+pandas>=2.2.0
+scikit-learn>=1.6.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+ipykernel>=6.29.0
